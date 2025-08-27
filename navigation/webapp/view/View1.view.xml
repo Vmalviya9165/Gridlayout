@@ -1,0 +1,11 @@
+<mvc:View controllerName="navigation.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <Label id="l" text="email"></Label>
+    <Input id="in" type="Text"></Input>
+    <Label id="la" text="password"></Label>
+    <Input id="inp" type="Number"></Input>
+    <Button id="_IDGenButton"  text="login" press="onPress"></Button>
+    </Page>
+</mvc:View>

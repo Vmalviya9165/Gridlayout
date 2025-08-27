@@ -1,0 +1,55 @@
+<mvc:View xmlns:layout="sap.ui.layout" controllerName="navigation.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="pagee" title="{i18n>title}" showNavButton="true" navButtonPress="goToBackPage">
+    <Panel id="_IDGenPanel" headerText="Employee Detials" expandable="true">
+    <content>
+    <layout:Grid id="_IDGenGrid1" defaultSpan="L6 M6" vSpacing="0">
+    <layout:content>
+    <Label id="_IDGenLabel" text="empId" class="sapUiTinyMarginTop"></Label>
+    <Input id="_IDGenInput" type="Number"></Input>
+    <Label id="_IDGenLabel1" text="empName" class="sapUiTinyMarginTop"></Label>
+    <Input id="_IDGenInput1" type="Text"></Input>
+    <Label id="_IDGenLabel2" text="empAddress" class="sapUiTinyMarginTop"></Label>
+    <Input id="_IDGenInput2" type="Text"></Input>
+    <Label id="_IDGenLabel3" text="empSalary" class="sapUiTinyMarginTop"></Label>
+    <Input id="_IDGenInput3" type="Number"></Input>
+    </layout:content>
+    </layout:Grid>
+    </content>
+    </Panel>
+    <Panel id="_-IDGenPanel" headerText="Faimly Detials" expandable="true">
+    <content>
+    <layout:Grid id="_-IDGenGrid1" defaultSpan="L3 M3" vSpacing="0">
+    <layout:content>
+    <Label id="_-IDGenLabel" text="empName" class="sapUiTinyMarginTop"></Label>
+    <Input id="_-IDGenInput" type="Text" ></Input>
+    <Label id="_-IDGenLabel1" text="FatherName" class="sapUiTinyMarginTop"></Label>
+    <Input id="_-IDGenInput1" type="Text"></Input>
+    <Label id="_I-DGenLabel2" text="MotherName" class="sapUiTinyMarginTop"></Label>
+    <Input id="_-IDGenInput2" type="Text"></Input>
+    <Label id="_-IDGenLabel3" text="SiblingName" class="sapUiTinyMarginTop"></Label>
+    <Input id="_-IDGenInput3" type="Text"></Input>
+    </layout:content>
+    </layout:Grid>
+    </content>
+    </Panel>
+    <Panel id="_-IDGenPanell" headerText="Personal Detials" expandable="true">
+    <content>
+    <layout:Grid id="_-IDGenGrid1l" defaultSpan="L2 M2" vSpacing="0">
+    <layout:content>
+    <Label id="_-IDGenLabell" text="empName" class="sapUiTinyMarginTop"></Label>
+    <Input id="_-IDGenInputk" type="Text" ></Input>
+    <Label id="_-IDGenLabelh1" text="Sex" class="sapUiTinyMarginTop"></Label>
+    <Input id="_-IDGenInpkut1" type="Text"></Input>
+    <Label id="_I-DGenLakkbel2" text="mobile number" class="sapUiTinyMarginTop"></Label>
+    <Input id="_-IDGenInpukt2" type="Number"></Input>
+    <Label id="_-IDGenLabelk3" text="Gmail id" class="sapUiTinyMarginTop"></Label>
+    <Input id="_-IDGenIknput3" type="Text"></Input>
+    </layout:content>
+    </layout:Grid>
+    </content>
+    </Panel>
+    <Button id="b8" text="Go back" press="onBack"></Button>
+    </Page>
+</mvc:View>
